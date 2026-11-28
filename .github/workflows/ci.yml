@@ -83,6 +83,7 @@ jobs:
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
+          fetch-depth: 2 # the PR merge commit and both parents, for scripts/affected.sh
           persist-credentials: false
       - uses: ./.github/actions/setup
       - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0
@@ -93,13 +94,30 @@ jobs:
       - name: Toolchain compatibility (TypeScript/ESLint vs lint plugins)
         run: pnpm check:toolchain
       - run: pnpm format:check
-      - run: pnpm turbo run lint typecheck test build --cache-dir=.turbo/cache
+      # PRs only check the apps and packages they can affect (ADR 0012): a blog article doesn't rebuild, test or
+      # audit wf-trade-helper. Pushes to main and merge groups check everything, as a safety net.
+      - name: Affected apps and packages
+        id: affected
+        run: |
+          if [ "$GITHUB_EVENT_NAME" = pull_request ]; then scripts/affected.sh HEAD^1
+          else printf 'any=true\nfilters=\napps=%s\n' "$(ls apps | tr '\n' ' ' | sed 's/ $//')" | tee -a "$GITHUB_OUTPUT"; fi
+      - if: steps.affected.outputs.any == 'true'
+        run: pnpm turbo run lint typecheck test build --cache-dir=.turbo/cache $FILTERS
+        env:
+          FILTERS: ${{ steps.affected.outputs.filters }}
       - name: Install Playwright Chromium
+        if: steps.affected.outputs.apps != ''
         run: pnpm --filter @troules/index exec playwright install --with-deps chromium
       - name: End-to-end + accessibility (axe)
-        run: pnpm turbo run e2e --cache-dir=.turbo/cache
+        if: steps.affected.outputs.apps != ''
+        run: pnpm turbo run e2e --cache-dir=.turbo/cache $FILTERS
+        env:
+          FILTERS: ${{ steps.affected.outputs.filters }}
       - name: Lighthouse budgets
+        if: steps.affected.outputs.apps != ''
         run: pnpm lighthouse
+        env:
+          APPS: ${{ steps.affected.outputs.apps }}
       - if: failure()
         uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:

@@ -8,7 +8,7 @@
 **Local** (lefthook): pre-commit prettier + secret-shape scan; commit-msg commitlint (Conventional Commits);
 pre-push lint + typecheck + unit tests (Turbo-cached).
 
-**CI** (`.github/workflows/ci.yml`, every PR and push to main):
+**CI** (`.github/workflows/ci.yml`, every PR and push to main; PRs only check the apps they affect, ADR 0012):
 
 | Job                       | What                                                                                                                                                                                                                                                                |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
@@ -49,5 +49,6 @@ account).
 
 ## Consequences
 
-- A PR takes ~4–6 min of CI. Turbo cache (actions/cache) keeps unchanged packages fast.
+- A PR takes ~2–8 min of CI depending on which apps it affects (ADR 0012). Turbo cache (actions/cache) keeps
+  unchanged packages fast.
 - Skipped conditional jobs count as passing for required checks.

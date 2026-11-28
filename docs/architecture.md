@@ -36,6 +36,7 @@ flowchart LR
 | Market data           | wf-trade-helper: VM sweep of warframe.market, sample fixtures until Supabase          | [0009](adr/0009-market-data.md)                  |
 | Dependency updates    | Dependabot patch/minor auto-merged once required checks pass; majors manual           | [0010](adr/0010-dependabot-automerge.md)         |
 | Standalone sites      | Same monorepo, own `*.vercel.app` domain, not in the registry/index (`papy-eydoux`)   | [0011](adr/0011-standalone-sites.md)             |
+| Affected-only PR CI   | PRs lint/build/test/e2e/Lighthouse only the apps their change affects                 | [0012](adr/0012-affected-only-ci.md)             |
 
 ## Limits that matter (free tiers, checked 2026-10)
 
