@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-labelledby="t3">
+  <title id="t3">Dette publique en Europe : niveau fin 2025 et hausse depuis fin 2019 (Fipeco, Eurostat)</title>
+  <rect x="0" y="0" width="760" height="440" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" fill="#1f2937">
+    <text x="380" y="26" font-size="16" font-weight="700" text-anchor="middle">Dette publique fin 2025, en % du PIB</text>
+    <g font-size="13" text-anchor="end" fill="#374151">
+      <text x="160" y="60">Grèce</text>
+      <text x="160" y="88">Italie</text>
+      <text x="160" y="116" font-weight="700" fill="#b91c1c">France</text>
+      <text x="160" y="144">Zone euro</text>
+      <text x="160" y="172">Allemagne</text>
+      <text x="160" y="200">Pays-Bas</text>
+    </g>
+    <rect x="170" y="46" width="438.3" height="18" fill="#9ca3af"/>
+    <rect x="170" y="74" width="411.3" height="18" fill="#9ca3af"/>
+    <rect x="170" y="102" width="346.8" height="18" fill="#b91c1c"/>
+    <rect x="170" y="130" width="263.4" height="18" fill="#1e3a8a"/>
+    <rect x="170" y="158" width="190.5" height="18" fill="#9ca3af"/>
+    <rect x="170" y="186" width="133.2" height="18" fill="#9ca3af"/>
+    <g font-size="12" font-weight="700" fill="#111827">
+      <text x="614" y="60">146,1</text>
+      <text x="587" y="88">137,1</text>
+      <text x="523" y="116">115,6</text>
+      <text x="440" y="144">87,8</text>
+      <text x="367" y="172">63,5</text>
+      <text x="309" y="200">44,4</text>
+    </g>
+    <line x1="350" y1="40" x2="350" y2="212" stroke="#111827" stroke-width="1.5" stroke-dasharray="5 4"/>
+    <text x="354" y="222" font-size="11" fill="#374151">Seuil de Maastricht : 60 %</text>
+    <text x="380" y="262" font-size="16" font-weight="700" text-anchor="middle">Hausse de fin 2019 à fin 2025, en points de PIB</text>
+    <g font-size="13" text-anchor="end" fill="#374151">
+      <text x="160" y="296">Finlande</text>
+      <text x="160" y="326" font-weight="700" fill="#b91c1c">France</text>
+      <text x="160" y="356">Zone euro</text>
+    </g>
+    <rect x="170" y="282" width="464" height="18" fill="#9ca3af"/>
+    <rect x="170" y="312" width="348" height="18" fill="#b91c1c"/>
+    <rect x="170" y="342" width="84" height="18" fill="#1e3a8a"/>
+    <g font-size="12" font-weight="700" fill="#111827">
+      <text x="640" y="296">+23,2</text>
+      <text x="524" y="326">+17,4</text>
+      <text x="260" y="356">+4,2</text>
+    </g>
+    <text x="380" y="400" font-size="11" text-anchor="middle" fill="#4b5563">France : deuxième plus forte hausse de l'Union après la Finlande.</text>
+    <text x="380" y="418" font-size="11" text-anchor="middle" fill="#4b5563">Source : Fipeco, « Le montant et l'évolution de la dette publique », mai 2026, d'après Eurostat (avril 2026).</text>
+  </g>
+</svg>

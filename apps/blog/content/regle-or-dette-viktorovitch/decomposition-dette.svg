@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" role="img" aria-labelledby="t2">
+  <title id="t2">Décomposition de la hausse de la dette publique de 2016 à 2023 en points de PIB (OFCE)</title>
+  <rect x="0" y="0" width="760" height="440" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" fill="#1f2937">
+    <text x="380" y="26" font-size="17" font-weight="700" text-anchor="middle">D'où viennent les +12,6 points de dette de 2016 à 2023 ?</text>
+    <g font-size="12" fill="#4b5563" text-anchor="end">
+      <text x="58" y="334">0</text>
+      <text x="58" y="256">5</text>
+      <text x="58" y="178">10</text>
+      <text x="58" y="101">15</text>
+    </g>
+    <g stroke="#e5e7eb" stroke-width="1">
+      <line x1="64" y1="330" x2="740" y2="330"/>
+      <line x1="64" y1="252.2" x2="740" y2="252.2"/>
+      <line x1="64" y1="174.4" x2="740" y2="174.4"/>
+      <line x1="64" y1="96.7" x2="740" y2="96.7"/>
+    </g>
+    <rect x="70" y="200.9" width="70" height="129.1" fill="#d97706"/>
+    <rect x="155" y="107.6" width="70" height="93.3" fill="#b91c1c"/>
+    <rect x="240" y="65.6" width="70" height="42" fill="#6b7280"/>
+    <rect x="325" y="57.8" width="70" height="7.8" fill="#6b7280"/>
+    <rect x="410" y="57.8" width="70" height="28" fill="#15803d"/>
+    <rect x="495" y="85.8" width="70" height="24.9" fill="#15803d"/>
+    <rect x="580" y="110.7" width="70" height="23.3" fill="#15803d"/>
+    <rect x="665" y="134" width="70" height="196" fill="#1e3a8a"/>
+    <g stroke="#9ca3af" stroke-width="1" stroke-dasharray="3 3">
+      <line x1="140" y1="200.9" x2="155" y2="200.9"/>
+      <line x1="225" y1="107.6" x2="240" y2="107.6"/>
+      <line x1="310" y1="65.6" x2="325" y2="65.6"/>
+      <line x1="395" y1="57.8" x2="410" y2="57.8"/>
+      <line x1="480" y1="85.8" x2="495" y2="85.8"/>
+      <line x1="565" y1="110.7" x2="580" y2="110.7"/>
+      <line x1="650" y1="134" x2="665" y2="134"/>
+    </g>
+    <g font-size="13" font-weight="700" text-anchor="middle" fill="#111827">
+      <text x="105" y="193">+8,3</text>
+      <text x="190" y="100">+6,0</text>
+      <text x="275" y="58">+2,7</text>
+      <text x="360" y="50">+0,5</text>
+      <text x="445" y="101">−1,8</text>
+      <text x="530" y="126">−1,6</text>
+      <text x="615" y="149">−1,5</text>
+      <text x="700" y="126">12,6</text>
+    </g>
+    <g font-size="11" text-anchor="middle" fill="#374151">
+      <text x="105" y="348">Mesures</text>
+      <text x="105" y="362">de crise</text>
+      <text x="190" y="348">Choix</text>
+      <text x="190" y="362">structurels</text>
+      <text x="275" y="348">Opérations</text>
+      <text x="275" y="362">financières</text>
+      <text x="360" y="348">Autres</text>
+      <text x="360" y="362">effets</text>
+      <text x="445" y="348">Inflation</text>
+      <text x="445" y="362">(effet prix)</text>
+      <text x="530" y="348">Baisse des</text>
+      <text x="530" y="362">intérêts</text>
+      <text x="615" y="348">Conjoncture</text>
+      <text x="615" y="362">(écart de PIB)</text>
+      <text x="700" y="348">Hausse</text>
+      <text x="700" y="362">totale</text>
+    </g>
+    <text x="380" y="392" font-size="11" text-anchor="middle" fill="#4b5563">En points de PIB. Si le plan de relance est classé en mesure de crise : 10,4 points pour les crises, 3,9 pour les choix structurels.</text>
+    <text x="380" y="408" font-size="11" text-anchor="middle" fill="#4b5563">« Opérations financières » : ajustements flux-stock (achats et cessions d'actifs, trésorerie, prêts).</text>
+    <text x="380" y="424" font-size="11" text-anchor="middle" fill="#4b5563">Source : OFCE, « Les crises expliquent-elles la hausse de la dette publique en France ? », mai 2024.</text>
+  </g>
+</svg>
