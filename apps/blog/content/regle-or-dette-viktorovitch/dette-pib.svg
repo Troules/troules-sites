@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 420" width="760" height="420" role="img" aria-labelledby="t1">
+  <title id="t1">Dette publique de la France en pourcentage du PIB, fin 2018 à mi-2026 (Insee)</title>
+  <rect x="0" y="0" width="760" height="420" fill="#ffffff"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, Roboto, sans-serif" fill="#1f2937">
+    <text x="380" y="26" font-size="17" font-weight="700" text-anchor="middle">Dette publique (Maastricht), en % du PIB</text>
+    <g font-size="12" fill="#4b5563" text-anchor="end">
+      <text x="62" y="344">95</text>
+      <text x="62" y="288">100</text>
+      <text x="62" y="232">105</text>
+      <text x="62" y="176">110</text>
+      <text x="62" y="120">115</text>
+      <text x="62" y="64">120</text>
+    </g>
+    <g stroke="#e5e7eb" stroke-width="1">
+      <line x1="70" y1="340" x2="720" y2="340"/>
+      <line x1="70" y1="284" x2="720" y2="284"/>
+      <line x1="70" y1="228" x2="720" y2="228"/>
+      <line x1="70" y1="172" x2="720" y2="172"/>
+      <line x1="70" y1="116" x2="720" y2="116"/>
+      <line x1="70" y1="60" x2="720" y2="60"/>
+    </g>
+    <rect x="230" y="60" width="70" height="280" fill="#fde68a" opacity="0.45"/>
+    <text x="265" y="332" font-size="11" text-anchor="middle" fill="#92400e">Covid</text>
+    <polyline fill="none" stroke="#b91c1c" stroke-width="3" points="110,300.8 185,304.2 260,117.1 335,140.6 410,156.3 485,177.6 560,142.9 635,108.2 700,71.2"/>
+    <g fill="#b91c1c">
+      <circle cx="110" cy="300.8" r="4.5"/>
+      <circle cx="185" cy="304.2" r="4.5"/>
+      <circle cx="260" cy="117.1" r="4.5"/>
+      <circle cx="335" cy="140.6" r="4.5"/>
+      <circle cx="410" cy="156.3" r="4.5"/>
+      <circle cx="485" cy="177.6" r="4.5"/>
+      <circle cx="560" cy="142.9" r="4.5"/>
+      <circle cx="635" cy="108.2" r="4.5"/>
+      <circle cx="700" cy="71.2" r="4.5"/>
+    </g>
+    <g font-size="12" font-weight="700" text-anchor="middle" fill="#111827">
+      <text x="110" y="290">98,5</text>
+      <text x="185" y="294">98,2</text>
+      <text x="260" y="107">114,9</text>
+      <text x="335" y="131">112,8</text>
+      <text x="410" y="147">111,4</text>
+      <text x="485" y="168">109,5</text>
+      <text x="560" y="133">112,6</text>
+      <text x="635" y="98">115,7</text>
+      <text x="700" y="61">119,0</text>
+    </g>
+    <g font-size="12" text-anchor="middle" fill="#374151">
+      <text x="110" y="360">T4 2018</text>
+      <text x="185" y="360">T4 2019</text>
+      <text x="260" y="360">T4 2020</text>
+      <text x="335" y="360">T4 2021</text>
+      <text x="410" y="360">T4 2022</text>
+      <text x="485" y="360">T4 2023</text>
+      <text x="560" y="360">T4 2024</text>
+      <text x="635" y="360">T4 2025</text>
+      <text x="700" y="360">T2 2026</text>
+    </g>
+    <text x="380" y="392" font-size="11" text-anchor="middle" fill="#4b5563">Source : Insee, dette au sens de Maastricht en fin de trimestre (base 2020).</text>
+    <text x="380" y="408" font-size="11" text-anchor="middle" fill="#4b5563">Axe vertical commençant à 95 % pour lisibilité.</text>
+  </g>
+</svg>
