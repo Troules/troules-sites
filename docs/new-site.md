@@ -10,7 +10,7 @@
    `playwright.config.ts` (pick new ports), `.gitignore`. Delete the generated `pnpm-workspace.yaml` and `README.md`.
    Add `<Telemetry />` to the root layout. Write at least one e2e test with axe.
 2. **Register** it in `packages/registry/src/index.ts` (status `soon` until it's live) and add a probe line to
-   `scripts/uptime-probe.sh` and a URL to `lighthouserc.json` + a server in `scripts/lighthouse.sh`.
+   `scripts/uptime-probe.sh` and a URL to `lighthouserc.json` + its port in `ports` in `scripts/lighthouse.sh`.
 3. `pnpm install && pnpm check && pnpm build && pnpm e2e`, `pnpm changeset`, open a PR.
 4. **Vercel** (owner): Add New › Project › import `Troules/troules-sites` › Root Directory `apps/<name>` ›
    Framework Next.js. Settings › Build and Deployment › Root Directory: keep _Include files outside the root directory_
