@@ -7,8 +7,14 @@ const POST = "/how-this-blog-works";
 test("home lists articles linking to their pages", async ({ page }) => {
   await page.goto("/");
   await expect(page.getByRole("heading", { level: 1, name: "Field notes" })).toBeVisible();
-  await page.getByRole("link", { name: "How this blog works" }).click();
-  await expect(page).toHaveURL(POST);
+  // Newest first and paginated: any fixed article eventually leaves page 1, so follow the first one listed.
+  const first = page.locator("main ol > li h2 a").first();
+  const href = await first.getAttribute("href");
+  const title = (await first.textContent())?.trim();
+  expect(href).toMatch(/^\/[a-z0-9-]+$/);
+  await first.click();
+  await expect(page).toHaveURL(href!);
+  await expect(page.getByRole("heading", { level: 1 })).toHaveText(title!);
 });
 
 test("article renders images, Mermaid diagrams and alerts", async ({ page }) => {
