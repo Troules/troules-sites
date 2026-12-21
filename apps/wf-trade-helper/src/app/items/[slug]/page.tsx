@@ -38,7 +38,9 @@ export async function generateMetadata({ params }: PageProps<"/items/[slug]">): 
 export default function ItemPage({ params }: PageProps<"/items/[slug]">) {
   return (
     <main className="mx-auto flex max-w-[1240px] flex-col gap-5 px-4 pt-6 pb-6 sm:px-5">
-      <Suspense fallback={<p className="text-muted py-24 text-center">Loading item…</p>}>
+      {/* A screen tall: even prerendered pages can paint this first (React streams large content after its fallback),
+          and a shorter one would let the footer show, then jump when the item appears. */}
+      <Suspense fallback={<p className="text-muted min-h-dvh py-24 text-center">Loading item…</p>}>
         <ItemDetails params={params} />
       </Suspense>
     </main>

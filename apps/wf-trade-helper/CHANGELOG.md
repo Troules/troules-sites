@@ -1,5 +1,11 @@
 # @troules/wf-trade-helper
 
+## 0.4.1
+
+### Patch Changes
+
+- Item pages no longer jump while loading: the "Loading item…" placeholder fills the screen, so the footer stays out of view until the item is there.
+
 ## 0.4.0
 
 ### Minor Changes
