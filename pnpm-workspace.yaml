@@ -32,3 +32,10 @@ catalog:
   "@vercel/analytics": ^2.0.1
   "@vercel/speed-insights": ^2.1.1
   sharp: 0.35.5
+
+# Security patches that exact pins upstream hold back. Remove each once its parent ships the newer version.
+overrides:
+  # @tailwindcss/typography 0.5.20 pins 6.0.10 (CPU exhaustion).
+  "@tailwindcss/typography>postcss-selector-parser": ^6.1.5
+  # pac-proxy-agent 9.1.0 (via @lhci/cli) pins 8.0.1, which needs the vulnerable basic-ftp 5.
+  "pac-proxy-agent>get-uri": ^8.0.2
