@@ -5,13 +5,13 @@
 
 ## Decision
 
-| Signal                    | Tool                                                                                                            | Cost                    |
-| ------------------------- | --------------------------------------------------------------------------------------------------------------- | ----------------------- |
-| Traffic (cookieless)      | Vercel Web Analytics (`@troules/ui/telemetry`)                                                                  | Hobby: 50k events/month |
-| Real-user Core Web Vitals | Vercel Speed Insights                                                                                           | Hobby free tier         |
-| Availability + content    | `uptime.yml`: every 30 min, HTTPS 200 + marker per site → GitHub issue `uptime` (+ ntfy if `NTFY_TOPIC` secret) | free (public repo)      |
-| Build / deploy failures   | Vercel commit statuses + GitHub notifications                                                                   | free                    |
-| Lab performance budget    | Lighthouse in CI                                                                                                | free                    |
+| Signal                    | Tool                                                                            | Cost                    |
+| ------------------------- | ------------------------------------------------------------------------------- | ----------------------- |
+| Traffic (cookieless)      | Vercel Web Analytics (`@troules/ui/telemetry`)                                  | Hobby: 50k events/month |
+| Real-user Core Web Vitals | Vercel Speed Insights                                                           | Hobby free tier         |
+| Availability + content    | `uptime.yml`: every 30 min, HTTPS 200 + marker per site → GitHub issue `uptime` | free (public repo)      |
+| Build / deploy failures   | Vercel commit statuses + GitHub notifications                                   | free                    |
+| Lab performance budget    | Lighthouse in CI                                                                | free                    |
 
 Both Analytics and Speed Insights must be enabled once per Vercel project (dashboard toggle).
 
