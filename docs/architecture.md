@@ -30,7 +30,7 @@ flowchart LR
 | Blog content          | Markdown + front matter in git, rendered without code execution; SVG + Mermaid        | [0003](adr/0003-blog-content-markdown-in-git.md) |
 | Publishing            | Hermes opens PRs; owner approves from Telegram; merge pinned to the previewed SHA     | [0004](adr/0004-publishing-from-telegram.md)     |
 | Quality gates / CI/CD | lint, types, unit, e2e + axe, Lighthouse, changesets, rulesets, supply-chain controls | [0005](adr/0005-quality-gates-and-release.md)    |
-| Monitoring            | Vercel Web Analytics + Speed Insights, uptime probe → issue + ntfy                    | [0006](adr/0006-monitoring.md)                   |
+| Monitoring            | Vercel Web Analytics + Speed Insights, uptime probe → issue                           | [0006](adr/0006-monitoring.md)                   |
 | Domains               | dynv6 zone `troules.dynv6.net` → Vercel                                               | [0007](adr/0007-domains-dynv6.md)                |
 | Index design          | Liquid glass as progressive enhancement                                               | [0008](adr/0008-liquid-glass.md)                 |
 | Market data           | wf-trade-helper: VM sweep of warframe.market, sample fixtures until Supabase          | [0009](adr/0009-market-data.md)                  |

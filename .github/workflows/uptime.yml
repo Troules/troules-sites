@@ -27,12 +27,10 @@ jobs:
         if: steps.probe.outcome == 'failure'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
         run: |
           body="$(cat probe.txt)"$'\n\n'"Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}"
           n=$(gh issue list --label uptime --state open --json number -q '.[0].number')
           if [ -n "$n" ]; then gh issue comment "$n" --body "$body"; else
             gh label create uptime --color B60205 --force >/dev/null
             gh issue create --title "Site down" --label uptime --body "$body"; fi
-          if [ -n "$NTFY_TOPIC" ]; then curl -fsS -H "Title: troules-sites down" -d "$(head -c 400 probe.txt)" "https://ntfy.sh/$NTFY_TOPIC" >/dev/null || true; fi
           exit 1
